@@ -1,0 +1,6 @@
+begin pid=13700 type=gp vertices=62 table_MiB=768
+GP 31 heap 0 outer_child_loses 0
+checkpoint calls=16777216 cpu_s=3.2413 maxrss_kib=807010304 evictions=39
+GP 31 heap 0 inner_child_loses 0
+RESULT gp 31 0
+end calls=30660960 hits=57237340 evictions=224 cpu_s=6.16052

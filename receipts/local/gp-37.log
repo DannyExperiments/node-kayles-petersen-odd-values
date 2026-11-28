@@ -1,0 +1,34 @@
+begin pid=14182 type=gp vertices=74 table_MiB=1536
+checkpoint calls=16777216 cpu_s=3.35917 maxrss_kib=1612316672 evictions=0
+checkpoint calls=33554432 cpu_s=6.98609 maxrss_kib=1612316672 evictions=8
+checkpoint calls=50331648 cpu_s=10.7389 maxrss_kib=1612316672 evictions=57
+checkpoint calls=67108864 cpu_s=14.4309 maxrss_kib=1612316672 evictions=125
+checkpoint calls=83886080 cpu_s=18.3759 maxrss_kib=1612316672 evictions=342
+checkpoint calls=100663296 cpu_s=22.3754 maxrss_kib=1612316672 evictions=913
+checkpoint calls=117440512 cpu_s=26.4061 maxrss_kib=1612316672 evictions=2017
+checkpoint calls=134217728 cpu_s=30.4247 maxrss_kib=1612316672 evictions=4061
+checkpoint calls=150994944 cpu_s=34.3289 maxrss_kib=1612316672 evictions=7062
+checkpoint calls=167772160 cpu_s=38.306 maxrss_kib=1612316672 evictions=11193
+checkpoint calls=184549376 cpu_s=42.3296 maxrss_kib=1612316672 evictions=17797
+checkpoint calls=201326592 cpu_s=46.4198 maxrss_kib=1612316672 evictions=26921
+checkpoint calls=218103808 cpu_s=50.5855 maxrss_kib=1612316672 evictions=38720
+GP 37 heap 0 outer_child_loses 0
+checkpoint calls=234881024 cpu_s=54.7077 maxrss_kib=1612316672 evictions=54025
+checkpoint calls=251658240 cpu_s=58.8279 maxrss_kib=1612316672 evictions=70683
+checkpoint calls=268435456 cpu_s=62.9714 maxrss_kib=1612316672 evictions=90497
+checkpoint calls=285212672 cpu_s=67.1332 maxrss_kib=1612316672 evictions=116814
+checkpoint calls=301989888 cpu_s=71.3669 maxrss_kib=1612316672 evictions=148795
+checkpoint calls=318767104 cpu_s=75.5748 maxrss_kib=1612316672 evictions=182173
+checkpoint calls=335544320 cpu_s=79.7304 maxrss_kib=1612316672 evictions=224824
+checkpoint calls=352321536 cpu_s=83.9148 maxrss_kib=1612316672 evictions=274040
+checkpoint calls=369098752 cpu_s=88.1035 maxrss_kib=1612316672 evictions=330668
+checkpoint calls=385875968 cpu_s=92.4064 maxrss_kib=1612316672 evictions=404016
+checkpoint calls=402653184 cpu_s=96.7012 maxrss_kib=1612316672 evictions=488942
+checkpoint calls=419430400 cpu_s=100.916 maxrss_kib=1612316672 evictions=574540
+checkpoint calls=436207616 cpu_s=105.2 maxrss_kib=1612316672 evictions=676828
+checkpoint calls=452984832 cpu_s=109.485 maxrss_kib=1612316672 evictions=790830
+checkpoint calls=469762048 cpu_s=113.766 maxrss_kib=1612316672 evictions=913211
+checkpoint calls=486539264 cpu_s=118.056 maxrss_kib=1612316672 evictions=1051364
+GP 37 heap 0 inner_child_loses 0
+RESULT gp 37 0
+end calls=499359229 hits=1015117130 evictions=1165535 cpu_s=121.316

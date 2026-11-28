@@ -1,0 +1,3 @@
+begin pid=13695 type=control vertices=10 table_MiB=1
+raw comparisons=4096 positive singleton+1=1 negative empty+1=0 full+0(wrong)=0 full+1(correct)=1
+end calls=4748 hits=3298 evictions=0 cpu_s=0.001558

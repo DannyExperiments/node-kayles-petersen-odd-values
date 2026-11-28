@@ -1,0 +1,12 @@
+begin pid=13716 type=gp vertices=66 table_MiB=768
+checkpoint calls=16777216 cpu_s=3.23509 maxrss_kib=807010304 evictions=4
+checkpoint calls=33554432 cpu_s=6.79055 maxrss_kib=807010304 evictions=82
+checkpoint calls=50331648 cpu_s=10.5136 maxrss_kib=807010304 evictions=587
+GP 33 heap 0 outer_child_loses 1
+checkpoint calls=67108864 cpu_s=14.3008 maxrss_kib=807010304 evictions=2414
+GP 33 heap 0 inner_child_loses 0
+GP 33 heap 1 outer_child_loses 0
+checkpoint calls=83886080 cpu_s=18.1253 maxrss_kib=807010304 evictions=6291
+GP 33 heap 1 inner_child_loses 0
+RESULT gp 33 1
+end calls=92834259 hits=179086324 evictions=9364 cpu_s=20.2524

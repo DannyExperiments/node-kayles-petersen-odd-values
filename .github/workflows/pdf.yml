@@ -1,0 +1,26 @@
+name: PDF build
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Copy only the manuscript inputs
+        run: mkdir ci-paper && cp paper/main.tex paper/references.bib ci-paper/
+      - name: Typeset the manuscript
+        uses: xu-cheng/latex-action@6549dc21effb2730855a1281407ecfcececc6c1b
+        with:
+          docker_image: ghcr.io/xu-cheng/texlive-historic-alpine@sha256:73a48f4fc1d3ee7357c8ea5d274af161541c0981432da33339eed7ac1f8e083d
+          root_file: main.tex
+          working_directory: ci-paper
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Check PDF and bibliography
+        run: |
+          test -s ci-paper/main.pdf
+          test -s ci-paper/main.bbl
+          ! grep -E 'There were undefined references|Citation .* undefined|Reference .* undefined' ci-paper/main.log

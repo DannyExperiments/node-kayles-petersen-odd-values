@@ -1,0 +1,67 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\raggedbottom
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{8}
+\title{Six odd-order Node-Kayles values on generalized Petersen graphs}
+\date{}
+\begin{document}
+\begin{abstract}
+We compute the normal-play Sprague--Grundy values on
+$GP(n,2)$ at the six odd orders from 27 to 37. In order, they are
+$1,0,0,1,0,0$. Direct minimum-excluded recursion gives the two
+opening values at each order. An independent computation with an auxiliary
+Nim heap verifies exactly the tests needed to recover the six root values.
+\end{abstract}
+\maketitle
+\paragraph{Problem.}
+Brown et al.~\cite{brown} computed the first twenty values, beginning at
+$n=5$, and proved every even term zero. The public table A316533~\cite{oeis}
+includes Fan's extension through $n=26$~\cite{fan}. Here we evaluate the next six odd orders.
+The vertices are $u_i,v_i$ with $i$ modulo $n$, and the edges are
+$u_i u_{i+1}, v_i v_{i+2}, u_i v_i$. A move removes one remaining
+vertex and all its remaining neighbors. A player with no move loses.
+\paragraph{Computation.}
+For the available set $S$, let $g(\emptyset)=0$ and
+$g(S)=\operatorname{mex}\{g(S\setminus N[x]):x\in S\}$
+for $S\ne\emptyset$. The mex is the least missing nonnegative integer.
+Rotation acts transitively on each ring. Writing $U$ and $V$ for the
+values after the $u_0$ and $v_0$ openings, the initial value is
+$\operatorname{mex}\{U,V\}$. The exhaustive evaluations give
+\[
+\begin{array}{r|rrrrrr}
+n&27&29&31&33&35&37\\ \hline
+U&0&2&1&0&1&1\\
+V&0&4&2&3&3&1\\
+g&1&0&0&1&0&0
+\end{array}
+\]
+For example, at $n=33$ an outer move leaves a losing position and an
+inner move leaves value three. Only the outer opening wins.
+\paragraph{Correctness and independent test.}
+Induction on $|S|$ proves the direct recurrence. Connected components
+combine by bitwise XOR. Rotation and reflection preserve all three
+edge types, and cache hits check the full board key. A play uses at
+most one endpoint of each of the $n$ spokes. Induction on game-tree
+height bounds all values by $n$, so the six-bit values are sufficient.
+To check a child against $k$, a second program solves the sum of that
+child and a Nim heap of size $k$. Its losing positions are exactly those
+with child value $k$. Moves either decrease the board or decrease the
+heap. Testing $k=0,1,2$ in order until both opening equalities fail
+determines the full root value. The two programs take graph parameters
+as inputs and compute their answers before comparison with the table.
+\paragraph{Scope.}
+This is a finite computational result. A search through November 28,
+2026 located no earlier public evaluation at these six odd orders.
+The general odd-order question remains open. Internally reviewed.
+\paragraph{Research disclosure.}
+DannyExperiments directed the project. ChatGPT Astra 6.2 and Codex
+review agents audited the computation and prepared the evidence package.
+GPT-6.2 Sol checked the literature independently. The result has not
+undergone external peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

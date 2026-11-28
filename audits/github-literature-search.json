@@ -1,0 +1,61 @@
+{
+  "repo:elder-plinius/V3R1T4S created:<=2026-11-28 \"A316533\"": {
+    "count": 3,
+    "incomplete_results": false,
+    "items": [
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1095",
+        "[bank] node-kayles, crim & divisor-poset-game: update baselines and negative-run pitfalls"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1073",
+        "[claim] node-kayles-lattices-petersen-a316632-a316533: 5 newly resolved Brown et al. Table 1 cells"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/853",
+        "[bank] node-kayles-lattices-petersen-a316632-a316533: open outcomes and nimbers on 3xn lattices, grids, and GP(n,2)"
+      ]
+    ]
+  },
+  "repo:elder-plinius/V3R1T4S created:<=2026-11-28 \"node-kayles\"": {
+    "count": 3,
+    "incomplete_results": false,
+    "items": [
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1095",
+        "[bank] node-kayles, crim & divisor-poset-game: update baselines and negative-run pitfalls"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/853",
+        "[bank] node-kayles-lattices-petersen-a316632-a316533: open outcomes and nimbers on 3xn lattices, grids, and GP(n,2)"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1073",
+        "[claim] node-kayles-lattices-petersen-a316632-a316533: 5 newly resolved Brown et al. Table 1 cells"
+      ]
+    ]
+  },
+  "\"A316533\" created:<=2026-11-28": {
+    "count": 3,
+    "incomplete_results": false,
+    "items": [
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1095",
+        "[bank] node-kayles, crim & divisor-poset-game: update baselines and negative-run pitfalls"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/1073",
+        "[claim] node-kayles-lattices-petersen-a316632-a316533: 5 newly resolved Brown et al. Table 1 cells"
+      ],
+      [
+        "https://github.com/elder-plinius/V3R1T4S/pull/853",
+        "[bank] node-kayles-lattices-petersen-a316632-a316533: open outcomes and nimbers on 3xn lattices, grids, and GP(n,2)"
+      ]
+    ]
+  },
+  "\"generalized Petersen\" \"kayles\" created:<=2026-11-28": {
+    "count": 0,
+    "incomplete_results": false,
+    "items": []
+  }
+}

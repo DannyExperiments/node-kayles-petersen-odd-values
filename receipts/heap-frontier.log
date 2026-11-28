@@ -1,0 +1,34 @@
+gp-2-27.log: GP 27 heap 0 outer_child_loses 1
+gp-2-27.log: GP 27 heap 0 inner_child_loses 1
+gp-2-27.log: GP 27 heap 1 outer_child_loses 0
+gp-2-27.log: GP 27 heap 1 inner_child_loses 0
+gp-2-27.log: RESULT gp 27 1
+gp-2-27.log: end calls=3172739 hits=5513667 evictions=0 cpu_s=0.576058
+gp-2-27.log: wrapper exit 0 maxrss_kib 132864 user_s 0.589801 sys_s 0.201766
+gp-2-29.log: GP 29 heap 0 outer_child_loses 0
+gp-2-29.log: GP 29 heap 0 inner_child_loses 0
+gp-2-29.log: RESULT gp 29 0
+gp-2-29.log: end calls=10488321 hits=18836958 evictions=12 cpu_s=2.23005
+gp-2-29.log: wrapper exit 0 maxrss_kib 263936 user_s 2.250606 sys_s 0.347172
+gp-2-31.log: GP 31 heap 0 outer_child_loses 0
+gp-2-31.log: GP 31 heap 0 inner_child_loses 0
+gp-2-31.log: RESULT gp 31 0
+gp-2-31.log: end calls=30660960 hits=57237340 evictions=224 cpu_s=7.44265
+gp-2-31.log: wrapper exit 0 maxrss_kib 526080 user_s 7.463131 sys_s 0.734634
+wide-gp-2-33.log: GP 33 heap 0 outer_child_loses 1
+wide-gp-2-33.log: GP 33 heap 0 inner_child_loses 0
+wide-gp-2-33.log: GP 33 heap 1 outer_child_loses 0
+wide-gp-2-33.log: GP 33 heap 1 inner_child_loses 0
+wide-gp-2-33.log: RESULT gp 33 1
+wide-gp-2-33.log: end calls=92834259 hits=179086324 evictions=9364 cpu_s=34.274
+wide-gp-2-33.log: wrapper exit 0 maxrss_kib 788352 user_s 34.245868 sys_s 1.401562
+wide-gp-2-35.log: GP 35 heap 0 outer_child_loses 0
+wide-gp-2-35.log: GP 35 heap 0 inner_child_loses 0
+wide-gp-2-35.log: RESULT gp 35 0
+wide-gp-2-35.log: end calls=218658983 hits=433323429 evictions=38781 cpu_s=91.7107
+wide-gp-2-35.log: wrapper exit 0 maxrss_kib 1574784 user_s 91.807733 sys_s 1.758837
+wide-gp-2-37.log: GP 37 heap 0 outer_child_loses 0
+wide-gp-2-37.log: GP 37 heap 0 inner_child_loses 0
+wide-gp-2-37.log: RESULT gp 37 0
+wide-gp-2-37.log: end calls=499359229 hits=1015117130 evictions=1165535 cpu_s=226.109
+wide-gp-2-37.log: wrapper exit 0 maxrss_kib 1574784 user_s 226.175194 sys_s 1.110623

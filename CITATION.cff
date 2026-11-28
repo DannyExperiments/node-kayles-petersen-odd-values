@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the version of this dataset and computational paper that you used."
+title: "Six odd-order Node-Kayles values on generalized Petersen graphs"
+authors:
+  - name: DannyExperiments
+version: 1.0.0
+repository-code: "https://github.com/DannyExperiments/node-kayles-petersen-odd-values"
+keywords:
+  - Node-Kayles
+  - Sprague-Grundy values
+  - generalized Petersen graphs
+  - computational combinatorics
+  - impartial games
+doi: "10.5281/zenodo.24633023"

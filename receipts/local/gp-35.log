@@ -1,0 +1,18 @@
+begin pid=13738 type=gp vertices=70 table_MiB=1536
+checkpoint calls=16777216 cpu_s=3.36378 maxrss_kib=1612316672 evictions=0
+checkpoint calls=33554432 cpu_s=6.957 maxrss_kib=1612316672 evictions=2
+checkpoint calls=50331648 cpu_s=10.7827 maxrss_kib=1612316672 evictions=69
+checkpoint calls=67108864 cpu_s=14.5434 maxrss_kib=1612316672 evictions=228
+checkpoint calls=83886080 cpu_s=18.397 maxrss_kib=1612316672 evictions=640
+checkpoint calls=100663296 cpu_s=22.346 maxrss_kib=1612316672 evictions=1441
+GP 35 heap 0 outer_child_loses 0
+checkpoint calls=117440512 cpu_s=26.3296 maxrss_kib=1612316672 evictions=2807
+checkpoint calls=134217728 cpu_s=30.3132 maxrss_kib=1612316672 evictions=4710
+checkpoint calls=150994944 cpu_s=34.2802 maxrss_kib=1612316672 evictions=7666
+checkpoint calls=167772160 cpu_s=38.3349 maxrss_kib=1612316672 evictions=12353
+checkpoint calls=184549376 cpu_s=42.363 maxrss_kib=1612316672 evictions=18896
+checkpoint calls=201326592 cpu_s=46.4793 maxrss_kib=1612316672 evictions=27469
+checkpoint calls=218103808 cpu_s=50.607 maxrss_kib=1612316672 evictions=38398
+GP 35 heap 0 inner_child_loses 0
+RESULT gp 35 0
+end calls=218658983 hits=433323429 evictions=38781 cpu_s=50.7433

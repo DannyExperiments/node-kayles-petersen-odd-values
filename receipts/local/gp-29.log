@@ -1,0 +1,5 @@
+begin pid=13697 type=gp vertices=58 table_MiB=192
+GP 29 heap 0 outer_child_loses 0
+GP 29 heap 0 inner_child_loses 0
+RESULT gp 29 0
+end calls=10489492 hits=18839086 evictions=153 cpu_s=1.92217

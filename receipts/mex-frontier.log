@@ -1,0 +1,24 @@
+gp-series.log: orbit family=gp n=27 outer=0 seconds=4.636
+gp-series.log: orbit family=gp n=27 inner=0 seconds=4.648
+gp-series.log: result family=gp rows=2 cols=27 G=1 connected=324017 calls=18292562 seconds=4.648 pid=15066
+gp-series.log: resource maxrss_kib=153600 wall=5.847 user=1.348 exit=0
+gp-series.log: orbit family=gp n=29 outer=2 seconds=13.331
+gp-series.log: orbit family=gp n=29 inner=4 seconds=13.337
+gp-series.log: result family=gp rows=2 cols=29 G=0 connected=886578 calls=55464829 seconds=13.337 pid=15072
+gp-series.log: resource maxrss_kib=153600 wall=13.475 user=4.442 exit=0
+gp-series.log: orbit family=gp n=31 outer=1 seconds=12.198
+gp-series.log: orbit family=gp n=31 inner=2 seconds=12.214
+gp-series.log: result family=gp rows=2 cols=31 G=0 connected=2428929 calls=167226534 seconds=12.214 pid=15188
+gp-series.log: resource maxrss_kib=153600 wall=12.259 user=12.165 exit=0
+wide-series.log: orbit family=gp n=33 outer=0 seconds=175.024
+wide-series.log: orbit family=gp n=33 inner=3 seconds=175.088
+wide-series.log: result family=gp rows=2 cols=33 G=1 connected=6660445 calls=501730225 seconds=175.088 pid=15572
+wide-series.log: resource maxrss_kib=288768 wall=177.616 user=101.269 exit=0
+gp-large.log: orbit family=gp n=35 outer=1 seconds=159.692
+gp-large.log: orbit family=gp n=35 inner=3 seconds=159.788
+gp-large.log: result family=gp rows=2 cols=35 G=0 connected=18276331 calls=1490755038 seconds=159.788 pid=16214
+gp-large.log: resource maxrss_kib=370176 wall=160.008 user=156.719 exit=0
+gp-large.log: orbit family=gp n=37 outer=1 seconds=591.107
+gp-large.log: orbit family=gp n=37 inner=1 seconds=591.279
+gp-large.log: result family=gp rows=2 cols=37 G=0 connected=50175099 calls=4393086359 seconds=591.279 pid=16796
+gp-large.log: resource maxrss_kib=697856 wall=591.571 user=500.393 exit=0
